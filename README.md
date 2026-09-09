@@ -167,23 +167,6 @@ Non è necessario implementare un sistema avanzato di calendario: è sufficiente
 
 ---
 
-## 📌 Nota importante
-
-Non conta solo che le funzionalità siano presenti.
-
-Verrà valutato anche:
-
-- **come hai progettato il database;**
-- **come hai strutturato le API;**
-- **come hai gestito autenticazione e autorizzazione;**
-- **come hai affrontato sicurezza, validazione ed errori;**
-- **come hai organizzato il codice;**
-- **come hai gestito il vincolo temporale delle prenotazioni.**
-
-Una soluzione tecnicamente funzionante ma fragile, poco sicura o difficile da mantenere sarà quindi valutata di conseguenza.
-
----
-
 ## 🧠 Prima di iniziare
 
 Scrivi brevemente (3–5 righe):
@@ -230,7 +213,7 @@ La valutazione non si basa sulla tecnologia scelta, ma su come affronti il probl
 
 ## ⏱️ Tempo
 
-Tempo stimato per una soluzione base funzionante: **60-90 minuti**.
+Tempo stimato per una soluzione base funzionante: **60–90 minuti**.
 
 È normale dedicare più tempo per rifinire ulteriormente struttura, sicurezza o dettagli implementativi.
 
